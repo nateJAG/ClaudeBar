@@ -1,0 +1,9 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Built app bundle (rebuilt by make-app.sh)
+ClaudeBar.app/
+
+# macOS
+.DS_Store
